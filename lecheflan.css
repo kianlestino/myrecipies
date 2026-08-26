@@ -1,0 +1,20 @@
+.buttoncontainer {
+    text-align: center;
+}
+.leche {
+    text-align: center;
+}
+.button {
+
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: black;
+    color: wheat;
+    border-radius: 8px;
+    font-size: 16px;
+
+
+}
+.button:hover{
+    background-color: brown;
+}

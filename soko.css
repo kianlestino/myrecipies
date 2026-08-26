@@ -1,0 +1,41 @@
+body {
+    background-color: beige;
+}
+.Buttoncontainer {
+
+    text-align: center;
+}
+.tinoodngabutton {
+
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: black;
+    color: wheat;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.tinoodngabutton:hover{
+    background-color: brown;
+}
+.soko{
+    position: absolute;
+    right: 150px;
+    width: 400px;
+    top: 380px;
+}
+.ingredients {
+    line-height: 1.5;
+    font-size: 20px;
+}
+.Procedure {
+
+    text-align: justify;
+
+    line-height: 2.5;
+}
+.parag {
+    justify-content: center;
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}

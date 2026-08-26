@@ -1,0 +1,22 @@
+.desserts {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.desserts img {
+    width: 250px;
+
+}
+h1 {
+    text-align: center;
+}
+.choices {
+    
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    
+}
+body{
+    background-color: beige;
+}
